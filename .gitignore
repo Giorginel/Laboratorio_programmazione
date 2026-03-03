@@ -1,2 +1,4 @@
 compiler
-.exe
+*_td*
+*.exe
+
